@@ -1,12 +1,13 @@
 # Hi, I'm Revathy 👋
 
-**Data engineer and analyst in Berlin.** I build pipelines that check their own data, and the
-Power BI reports people actually open in the morning.
+**Data engineer and analyst in Berlin.** I build pipelines that check their own data, the
+Power BI reports people open every morning, and the automations that keep both running.
 
 - 🎓 M.Sc. Project Management & Data Science at **HTW Berlin** (2026 – 2028)
 - 💼 2 years as a data engineer and analyst: Snowflake, SQL, Python, Airflow, Power BI
+- ⚙️ Workflow automation: n8n, Airflow schedules, REST APIs and JSON checks in Python
 - 🧬 B.Tech in Biotechnology and pharma QA at Biocon, so I care about traceable, clean data
-- 🔎 Open to **Werkstudent** roles in data engineering, analytics engineering or BI:
+- 🔎 Open to **Werkstudent** roles in data engineering, analytics engineering, BI or workflow automation:
   20 h/week, up to 40 h in semester breaks
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-revathy--harichandran-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/revathy-harichandran)
@@ -30,6 +31,7 @@ Power BI reports people actually open in the morning.
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
@@ -38,6 +40,8 @@ Power BI reports people actually open in the morning.
 
 - **Tests before trust.** If a dbt test fails, the report doesn't refresh.
 - **Plain-English READMEs.** Every project explains its terms with an everyday example.
+- **Prototype fast, then harden.** A working end-to-end version first, built fast with AI coding
+  tools. Then tests, docs and CI before anyone relies on it.
 - **Privacy by default.** Hashed IDs, masking policies and EU-only storage where it matters.
 
 📍 Berlin · 🗣 English (C1), German (A2, improving)
