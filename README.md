@@ -19,7 +19,7 @@ Power BI reports people open every morning, and the automations that keep both r
 
 | Project | What it answers | Stack | Result |
 |---|---|---|---|
-| [**Practice Inbox Triage**](https://github.com/revathyh95-harichandran/berlin-practice-inbox-triage-workflow) | Which patient messages need a person right now? | n8n · FastAPI · Ollama · Docker · dbt | Local model: macro-F1 0.87 vs 0.77 for keyword rules; 30 of 30 urgent cases caught; 0 personal data leaked |
+| [**Patient Message Sorter**](https://github.com/revathyh95-harichandran/berlin-practice-inbox-triage-workflow) | Which patient messages need a person right now? | n8n · FastAPI · Ollama · Docker · dbt | Local model: macro-F1 0.87 vs 0.77 for keyword rules; 30 of 30 urgent cases caught; 0 personal data leaked |
 | [**Berlin Transit SLA Reliability Engine**](https://github.com/revathyh95-harichandran/berlin-transit-sla-reliability-engine) | Which Berlin lines, districts and hours miss the 5-minute promise? | dlt · Snowflake · dbt · DuckDB · Airflow · Power BI | 128,242 departures; buses cause 71 % of late departures |
 | [**CreditBridge**](https://github.com/revathyh95-harichandran/creditbridge-ai) | Should a lender approve this loan? | DuckDB · SQL · scikit-learn · Power BI · Streamlit | Decision rule 15 % cheaper than approving everyone |
 | [**Credit Card Fraud Detection**](https://github.com/revathyh95-harichandran/credit-card-fraud-detection) | Which payments should the fraud team check first? | pandas · XGBoost · SHAP | Top 50 alerts: 49 real frauds, 1 false alarm |
