@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Revathy 👋
 
-<!--
-**revathyh95-harichandran/revathyh95-harichandran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data engineer and analyst in Berlin.** I build pipelines that check their own data, and the
+Power BI reports people actually open in the morning.
 
-Here are some ideas to get you started:
+- 🎓 M.Sc. Project Management & Data Science at **HTW Berlin** (2026 – 2028)
+- 💼 2 years as a data engineer and analyst: Snowflake, SQL, Python, Airflow, Power BI
+- 🧬 B.Tech in Biotechnology and pharma QA at Biocon, so I care about traceable, clean data
+- 🔎 Open to **Werkstudent** roles in data engineering, analytics engineering or BI:
+  20 h/week, up to 40 h in semester breaks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-revathy--harichandran-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/revathy-harichandran)
+[![Email](https://img.shields.io/badge/Email-revathyh95%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:revathyh95@gmail.com)
+
+---
+
+## What I've built
+
+| Project | What it answers | Stack | Result |
+|---|---|---|---|
+| [**Berlin Transit SLA Reliability Engine**](https://github.com/revathyh95-harichandran/berlin-transit-sla-reliability-engine) | Which Berlin lines, districts and hours miss the 5-minute promise? | dlt · Snowflake · dbt · DuckDB · Airflow · Power BI | 128,242 departures; buses cause 71 % of late departures |
+| [**CreditBridge**](https://github.com/revathyh95-harichandran/creditbridge-ai) | Should a lender approve this loan? | DuckDB · SQL · scikit-learn · Power BI · Streamlit | Decision rule 15 % cheaper than approving everyone |
+| [**Credit Card Fraud Detection**](https://github.com/revathyh95-harichandran/credit-card-fraud-detection) | Which payments should the fraud team check first? | pandas · XGBoost · SHAP | Top 50 alerts: 49 real frauds, 1 false alarm |
+| [**SECOM Wafer Fault Prediction**](https://github.com/revathyh95-harichandran/secom-case-study) | Which wafers will fail final test? (HTW team case study) | scikit-learn · Boruta · imbalanced-learn | 590 sensors → 18, model picked by cost |
+
+## Tools I use every day
+
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+
+## How I work
+
+- **Tests before trust.** If a dbt test fails, the report doesn't refresh.
+- **Plain-English READMEs.** Every project explains its terms with an everyday example.
+- **Privacy by default.** Hashed IDs, masking policies and EU-only storage where it matters.
+
+📍 Berlin · 🗣 English (C1), German (A2, improving)
