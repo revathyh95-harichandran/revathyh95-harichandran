@@ -6,7 +6,7 @@ Power BI reports people open every morning, and the automations that keep both r
 - 🎓 M.Sc. Project Management & Data Science at **HTW Berlin** (2026 – 2028)
 - 💼 2 years as a data engineer and analyst: Snowflake, SQL, Python, Airflow, Power BI
 - ⚙️ Workflow automation: n8n, Airflow schedules, REST APIs and JSON checks in Python
-- 🧬 B.Tech in Biotechnology and pharma QA at Biocon, so I care about traceable, clean data
+- 🧬 B.E. in Biotechnology and pharma QA at Biocon, so I care about traceable, clean data
 - 🔎 Open to **Werkstudent** roles in data engineering, analytics engineering, BI or workflow automation:
   20 h/week, up to 40 h in semester breaks
 
