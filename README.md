@@ -19,6 +19,7 @@ Power BI reports people open every morning, and the automations that keep both r
 
 | Project | What it answers | Stack | Result |
 |---|---|---|---|
+| [**EU E-Commerce Margin Leakage Warehouse**](https://github.com/revathyh95-harichandran/eu-ecommerce-margin-leakage-warehouse) | Where does an online marketplace lose its margin? | dlt · DuckDB · dbt · Power BI · Terraform | Late-parcel refunds (€124k) cut net margin from 5.1 % to 0.4 % (synthetic data) |
 | [**Patient Message Sorter**](https://github.com/revathyh95-harichandran/berlin-practice-inbox-triage-workflow) | Which patient messages need a person right now? | n8n · FastAPI · Ollama · Docker · dbt | Local model: macro-F1 0.87 vs 0.77 for keyword rules; 30 of 30 urgent cases caught; 0 personal data leaked |
 | [**Berlin Transit SLA Reliability Engine**](https://github.com/revathyh95-harichandran/berlin-transit-sla-reliability-engine) | Which Berlin lines, districts and hours miss the 5-minute promise? | dlt · Snowflake · dbt · DuckDB · Airflow · Power BI | 128,242 departures; buses cause 71 % of late departures |
 | [**CreditBridge**](https://github.com/revathyh95-harichandran/creditbridge-ai) | Should a lender approve this loan? | DuckDB · SQL · scikit-learn · Power BI · Streamlit | Decision rule 15 % cheaper than approving everyone |
