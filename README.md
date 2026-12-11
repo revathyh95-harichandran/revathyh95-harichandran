@@ -21,6 +21,7 @@ Power BI reports people open every morning, and the automations that keep both r
 |---|---|---|---|
 | [**EU E-Commerce Margin Leakage Warehouse**](https://github.com/revathyh95-harichandran/eu-ecommerce-margin-leakage-warehouse) | Where does an online marketplace lose its margin? | dlt · DuckDB · dbt · Power BI · Terraform | Late-parcel refunds (€124k) cut net margin from 5.1 % to 0.4 % (synthetic data) |
 | [**Patient Message Sorter**](https://github.com/revathyh95-harichandran/berlin-practice-inbox-triage-workflow) | Which patient messages need a person right now? | n8n · FastAPI · Ollama · Docker · dbt | Local model: macro-F1 0.87 vs 0.77 for keyword rules; 30 of 30 urgent cases caught; 0 personal data leaked |
+| [**Support Request SLA Tracker**](https://github.com/revathyh95-harichandran/support-request-sla-tracker) | Who owns each support request, and when does a promise break? | Power Automate · Power Apps · SharePoint · Power BI | Email to ticket in 22 s; weekly Excel status 11 steps → 0 (synthetic data) |
 | [**Berlin Transit SLA Reliability Engine**](https://github.com/revathyh95-harichandran/berlin-transit-sla-reliability-engine) | Which Berlin lines, districts and hours miss the 5-minute promise? | dlt · Snowflake · dbt · DuckDB · Airflow · Power BI | 128,242 departures; buses cause 71 % of late departures |
 | [**CreditBridge**](https://github.com/revathyh95-harichandran/creditbridge-ai) | Should a lender approve this loan? | DuckDB · SQL · scikit-learn · Power BI · Streamlit | Decision rule 15 % cheaper than approving everyone |
 | [**Credit Card Fraud Detection**](https://github.com/revathyh95-harichandran/credit-card-fraud-detection) | Which payments should the fraud team check first? | pandas · XGBoost · SHAP | Top 50 alerts: 49 real frauds, 1 false alarm |
@@ -34,6 +35,8 @@ Power BI reports people open every morning, and the automations that keep both r
 ![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?logo=powerautomate&logoColor=white)
+![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?logo=powerapps&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
