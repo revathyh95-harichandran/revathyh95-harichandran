@@ -1,14 +1,16 @@
 # Hi, I'm Revathy 👋
 
-**Data engineer and analyst in Berlin.** I build pipelines that check their own data, the
-Power BI reports people open every morning, and the automations that keep both running.
+**Werkstudent / Working Student – Data Engineering, BI & AI Automation.** I build pipelines that
+check their own data, the Power BI reports people open every morning, and the automations that
+keep both running.
 
-- 🎓 M.Sc. Project Management & Data Science at **HTW Berlin** (2026 – 2028)
 - 💼 2 years as a data engineer and analyst: Snowflake, SQL, Python, Airflow, Power BI
-- ⚙️ Workflow automation: n8n, Airflow schedules, REST APIs and JSON checks in Python
-- 🧬 B.E. in Biotechnology and pharma QA at Biocon, so I care about traceable, clean data
+- 🤖 AI & workflow automation: n8n, LangGraph, LLMs, FastAPI, REST APIs
+- 🎓 M.Sc. Project Management & Data Science at **HTW Berlin** (2026 – 2028), 12+ months left
 - 🔎 Open to **Werkstudent** roles in data engineering, analytics engineering, BI or workflow automation:
-  20 h/week, up to 40 h in semester breaks
+  20 h/week, up to 40 h in semester breaks, my student visa/permit allows Werkstudent work
+- 📍 Berlin, Germany · open to on-site, hybrid and remote roles in Germany
+  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-revathy--harichandran-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/revathy-harichandran)
 [![Email](https://img.shields.io/badge/Email-revathyh95%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:revathyh95@gmail.com)
